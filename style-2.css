@@ -1,0 +1,188 @@
+/* ===== Basic Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.header {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+  background-color: #1f1f2e;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #2575fc;
+}
+
+/* ===== Home Section ===== */
+.home-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #2575fc;
+}
+
+/* ===== Movies Section ===== */
+.movies-section {
+  padding: 30px 20px 50px;
+  text-align: center;
+}
+
+.movies-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #1f1f2e;
+}
+
+/* Movie Grid - Responsive */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Movie Card */
+.movie-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Emoji Poster Placeholder */
+.movie-poster {
+  font-size: 4rem;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  border-radius: 12px;
+  padding: 30px 0;
+  margin-bottom: 15px;
+}
+
+.movie-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #1f1f2e;
+}
+
+.movie-card .genre {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.movie-card .rating {
+  font-size: 0.95rem;
+  color: #e6a800;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.movie-card .description {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ===== About Section ===== */
+.about-section {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.about-section h2 {
+  color: #2575fc;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background-color: #1f1f2e;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive Design for Mobile ===== */
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.7rem;
+  }
+
+  .navbar {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .navbar a {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .movies-section h2 {
+    font-size: 1.5rem;
+  }
+}
